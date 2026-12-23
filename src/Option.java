@@ -16,6 +16,10 @@ public class Option {
 		blocks.add(block);
 	}
 	
+	public ArrayList<TimeBlock> getBlocks() {
+		return this.blocks;
+	}
+	
 	public boolean conflictsWith(Option other) {
 		
 		/*loops through blocks and compares each block with each block 

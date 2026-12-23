@@ -20,4 +20,16 @@ public class TimeBlock {
 		
 		return false;
 	}
+	
+	public String getDay() {
+		return this.day;
+	}
+	
+	public int getStart() {
+		return this.start;
+	}
+	
+	public int getEnd() {
+		return this.end;
+	}
 }
