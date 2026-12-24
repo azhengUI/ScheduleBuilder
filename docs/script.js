@@ -108,7 +108,7 @@ function blocksOn(schedule, day) {
 
 function totalGap(schedule) {
     let total = 0;
-    const days = ["Mon", "Tue", "Wed", "Thu", "Fri"];
+    const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
     for (const day of days) {
         const blocks = blocksOn(schedule, day);
@@ -147,4 +147,16 @@ for (const schedule of schedules) {
     + " | gaps " + totalGap(schedule) + " min\n";
 }
   document.getElementById("output").textContent = result;
+});
+document.getElementById("add").addEventListener("click", () => {
+  const activity = document.getElementById("activity").value;
+  const option = document.getElementById("option").value;
+  const start = document.getElementById("start").value;
+  const end = document.getElementById("end").value;
+  const input = document.getElementById("input");
+
+  for (const box of document.querySelectorAll('input[name="day"]:checked')) {
+    const day = box.value;
+    input.value += `${activity},${option},${day},${start},${end}\n`;
+  }
 });

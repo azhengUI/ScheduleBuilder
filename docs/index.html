@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Schedule Builder</title>
+</head>
+<body>
+  <h1>Schedule Builder</h1>
+  <p>Activity: <input id="activity" placeholder="CMSC132"></p>
+<p>Option: <input id="option" placeholder="0101"></p>
+<p>
+  <label><input type="checkbox" name="day" value="Mon"> Mon</label>
+  <label><input type="checkbox" name="day" value="Tue"> Tue</label>
+  <label><input type="checkbox" name="day" value="Wed"> Wed</label>
+  <label><input type="checkbox" name="day" value="Thu"> Thu</label>
+  <label><input type="checkbox" name="day" value="Fri"> Fri</label>
+  <label><input type="checkbox" name="day" value="Sat"> Sat</label>
+  <label><input type="checkbox" name="day" value="Sun"> Sun</label>
+</p>
+<p>
+  From <input type="time" id="start"> to <input type="time" id="end">
+  <button id="add">Add</button>
+</p>
+  <textarea id="input" rows="12" cols="50"></textarea><br>
+  <button id="go">Build schedules</button>
+  <pre id="output"></pre>
+  <script src="script.js"></script>
+</body>
+</html>
